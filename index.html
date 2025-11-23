@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Looney Tunes & Hanna-Barbera — RetroToon</title>
+  <style>
+    :root{--bg:#1b1f3b;--card:#222860;--accent:#ffea00;--muted:#2c4a65}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;background:linear-gradient(180deg,#dff3ff 0%, #b7e1ff 100%);color:#0a1a2a}
+    header{padding:48px 6%;display:flex;gap:24px;align-items:center}
+    .logo{display:flex;flex-direction:column;gap:6px}
+    .logo h1{margin:0;font-size:28px;letter-spacing:1px}
+    .logo p{margin:0;color:#2c4a65}
+    nav{margin-left:auto}
+    nav a{color:#2c4a65;text-decoration:none;margin-left:18px;font-weight:600}
+
+    .hero{padding:28px 6%;display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center}
+    .hero-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:28px;border-radius:16px;backdrop-filter:blur(6px);box-shadow:0 10px 30px rgba(2,6,23,0.7)}
+    .hero-card h2{margin:0 0 12px 0;font-size:24px}
+    .hero-card p{color:#2c4a65;line-height:1.5}
+    .cta{margin-top:18px;display:inline-flex;align-items:center;gap:12px;background:var(--accent);color:#071028;padding:10px 16px;border-radius:12px;font-weight:700;cursor:pointer;border:none}
+
+    .carousel{border-radius:12px;overflow:hidden;position:relative}
+    .carousel img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:16/10}
+
+    main{padding:36px 6%}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:var(--card);padding:16px;border-radius:12px;transition:transform .35s cubic-bezier(.2,.9,.3,1),box-shadow .35s;box-shadow:0 6px 18px rgba(2,6,23,0.6);color:#ffffff}
+    .card:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(2,6,23,0.8)}
+    .thumb{height:160px;overflow:hidden;border-radius:8px;margin-bottom:12px}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    h3{margin:0 0 8px 0}
+    .meta{color:#2c4a65;font-size:14px}
+
+    footer{padding:28px 6%;color:#2c4a65;display:flex;justify-content:space-between;align-items:center}
+
+    .pulse{animation:pulse 3s infinite}
+    @keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.02)}100%{transform:scale(1)}}
+
+    .fade-up{opacity:0;transform:translateY(12px);animation:fadeUp .7s forwards}
+    .fade-up:nth-child(1){animation-delay:.05s}
+    .fade-up:nth-child(2){animation-delay:.1s}
+    .fade-up:nth-child(3){animation-delay:.15s}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.hero .carousel{order:-1}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>RetroToon</h1>
+      <p>Looney Tunes & Hanna-Barbera — Clásicos de nuestra infancia</p>
+    </div>
+    <nav>
+      <a href="#looney">Looney Tunes</a>
+      <a href="#hanna">Hanna-Barbera</a>
+      <a href="#about">Acerca de</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-card fade-up">
+      <h2>Caricaturas que marcaron la infancia</h2>
+      <p>Desde los traviesos Bugs Bunny hasta los misterios de Scooby-Doo, estos universos animados definieron la diversión de varias generaciones.</p>
+      <button class="cta" onclick="document.getElementById('looney').scrollIntoView({behavior:'smooth'})">Explorar colecciones →</button>
+    </div>
+
+    <div class="carousel pulse fade-up">
+      <img id="mainImg" src="https://external-preview.redd.it/hWtKgFgsm0rd423imuE7WIa1E4xkHxD92so8qUdYy5I.jpg?auto=webp&s=bac709cfa0008f39b3754ab878e68a37d8e94155" alt="Collage Looney Tunes & Hanna-Barbera">
+    </div>
+  </section>
+
+  <main>
+    <section id="looney">
+      <h2 style="margin-top:0">Looney Tunes</h2>
+      <p style="color:#2c4a65">Creado por Warner Bros., Looney Tunes presentó personajes icónicos como Bugs Bunny, Daffy Duck, Tweety y el Diablo de Tasmania.</p>
+
+      <div class="grid" style="margin-top:16px">
+        <article class="card fade-up">
+          <div class="thumb"><img src="https://external-preview.redd.it/hWtKgFgsm0rd423imuE7WIa1E4xkHxD92so8qUdYy5I.jpg?auto=webp&s=bac709cfa0008f39b3754ab878e68a37d8e94155" alt="Bugs Bunny"></div>
+          <h3>Bugs Bunny</h3>
+          <div class="meta">Debut: 1940 — El travieso conejo que siempre dice "¿Qué hay de nuevo, viejo?"</div>
+        </article>
+
+        <article class="card fade-up">
+          <div class="thumb"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnJBlm0PdkiINKjHygB8cNnNFXQduMqq8szw&s" alt="Daffy Duck"></div>
+          <h3>Daffy Duck</h3>
+          <div class="meta">Debut: 1937 — Caótico, egocéntrico y a menudo el antagonista de Bugs.</div>
+        </article>
+
+        <article class="card fade-up">
+          <div class="thumb"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEBsF6Lkf6qG6Duy9d0pXGIBEPHzdmk1Q3w&s" alt="Tweety & Sylvester"></div>
+          <h3>Tweety y Sylvester</h3>
+          <div class="meta">El clásico juego de gato y pájaro con astucia y travesuras.</div>
+        </article>
+
+        <article class="card fade-up">
+          <div class="thumb"><img src="https://i.pinimg.com/474x/37/d2/aa/37d2aa2bd3285300e56a77c5ab2b7912.jpg" alt="Diablo de Tasmania"></div>
+          <h3>Diablo de Tasmania</h3>
+          <div class="meta">Un torbellino de caos, gira y causa diversión cómica.</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="hanna" style="margin-top:44px">
+      <h2>Hanna-Barbera</h2>
+      <p style="color:#2c4a65">Hanna-Barbera creó clásicos como Los Picapiedra, Los Supersónicos, Scooby-Doo y Yogi Bear.</p>
+
+      <div class="grid" style="margin-top:16px">
+        <article class="card fade-up">
+          <div class="thumb"><img src="https://images.justwatch.com/backdrop/250257590/s640/scooby-doo-donde-estas" alt="Scooby-Doo"></div>
+          <h3>Scooby-Doo</h3>
+          <div class="meta">Debut: 1969 — El gran danés miedoso que resuelve misterios con su pandilla.</div>
+        </article>
+
+        <article class="card fade-up">
+          <div class="thumb"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY_UazC3hFozjq5GHD9xe4vUhjCC31WRFXkg&s" alt="Yogi Bear"></div>
+          <h3>Yogi Bear</h3>
+          <div class="meta">Un pícaro oso que roba canastas de picnic y busca impresionar.</div>
+        </article>
+
+        <article class="card fade-up">
+          <div class="thumb"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNmARlM3VLF3JrsMBtPt1cmE1Y7SWCzbfybA&s" alt="Los Picapiedra"></div>
+          <h3>Los Picapiedra</h3>
+          <div class="meta">Debut: 1960 — La sitcom prehistórica que marcó la animación en horario estelar.</div>
+        </article>
+
+        <article class="card fade-up">
+          <div class="thumb"><img src="https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/jetsons.jpg" alt="Los Supersónicos"></div>
+          <h3>Los Supersónicos</h3>
+          <div class="meta">Familia futurista que muestra la vida tecnológica y satírica del espacio.</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:44px">
+      <h2>Acerca de RetroToon</h2>
+      <p style="color:#2c4a65">Página fan dedicada a los clásicos de la animación estadounidense. Reemplaza las imágenes de ejemplo por las que tengas derechos.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div>© RetroToon — Tributo de fans</div>
+  </footer>
+
+  <script>
+    const images=[
+      'https://external-preview.redd.it/hWtKgFgsm0rd423imuE7WIa1E4xkHxD92so8qUdYy5I.jpg?auto=webp&s=bac709cfa0008f39b3754ab878e68a37d8e94155'
+    ];
+    let idx=0;
+    const mainImg=document.getElementById('mainImg');
+    setInterval(()=>{idx=(idx+1)%images.length;mainImg.src=images[idx];},3500);
+  </script>
+</body>
+</html>
